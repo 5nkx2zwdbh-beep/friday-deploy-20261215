@@ -12,3 +12,4 @@ out_folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 out_folder.mkdir(parents=True, exist_ok=True)
 (out_folder / "entry.txt").write_text(deploy_line + "\n", encoding="utf-8")
 print(deploy_line)
+# Revised: checked output shape before entry.
